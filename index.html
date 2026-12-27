@@ -1,386 +1,125 @@
-<!DOCTYPE html>
-<html lang="es" class="dark scroll-smooth">
+<!doctype html>
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="SAPCAS Microservices moderniza empresas mediante inteligencia artificial, automatización, datos e integraciones seguras, con experiencia en energía, banca, telecomunicaciones e industria." />
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-  <title>SAPCAS Microservices | IA, automatización y datos para empresas</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            darkBg: '#07111f',
-            primary: '#1e3a8a',
-            primarySoft: '#dbeafe',
-            steel: '#0f172a',
-            accent: '#38bdf8',
-            industrial: '#f59e0b'
-          },
-          boxShadow: {
-            'soft-glow': '0 0 40px rgba(56,189,248,0.16)',
-            'white-glow': '0 0 10px rgba(255,255,255,0.18)'
-          }
-        }
-      }
-    }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAPCAS Microservices | Automatiza procesos. Aprovecha tus datos.</title>
+<meta name="description" content="Identifica tareas manuales, conecta tus herramientas y convierte tus datos en decisiones. SAPCAS diseña soluciones de automatización e ingeniería del dato para empresas.">
+<meta name="theme-color" content="#101e2b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SAPCAS Microservices | Haz que tus datos trabajen para tu negocio">
+<meta property="og:description" content="Menos tareas manuales. Más control. Soluciones de datos y automatización adaptadas a tu empresa.">
+<meta property="og:url" content="https://sapcasmicroservices.com/">
+<link rel="canonical" href="https://sapcasmicroservices.com/">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<style>
+:root{color-scheme:light;--bg:#f7f8f6;--surface:#fff;--ink:#14272c;--muted:#52666b;--line:#dbe4e0;--accent:#0b7965;--mint:#a7f0d7;--navy:#101e2b;--navy2:#142e38;--shadow:0 20px 60px #102e2610}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #12a88b;outline-offset:4px}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.12;letter-spacing:-.04em}p{color:var(--muted)}.shell{width:min(1200px,calc(100% - 72px));margin:auto}.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--accent);margin-bottom:15px}.section{padding:82px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:32px}.section-head h2{font-size:clamp(2rem,4vw,3.3rem);max-width:700px}.section-head p{max-width:385px}.skip{position:absolute;top:-150px;left:8px;z-index:20;padding:12px;background:white}.skip:focus{top:8px}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:22px;height:76px}.brand{display:block;width:190px;flex-shrink:0}.brand img{width:100%;height:auto}nav{display:flex;gap:28px;align-items:center;font-size:.87rem;font-weight:650;color:var(--muted)}nav a:hover,footer a:hover{color:var(--accent)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;min-height:48px;border-radius:8px;border:1px solid transparent;font-weight:750;font-size:.95rem;line-height:1.4;transition:background .15s,transform .15s}.btn:hover{transform:translateY(-1px)}.primary{background:var(--accent);color:white}.primary:hover{background:#086550}.secondary{border-color:var(--line);background:white;color:var(--ink)}.secondary:hover{border-color:var(--accent)}.nav-cta{font-size:.83rem;padding:10px 15px;min-height:40px}.arrow{font-size:1.15em;line-height:1}.hero{position:relative;background:var(--navy);color:white;overflow:hidden;padding:100px 0 84px}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 86% 30%,#1d89704f,transparent 58%),linear-gradient(115deg,#101e2b 30%,#142e38);pointer-events:none}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#c4fbe309 1px,transparent 1px),linear-gradient(90deg,#c4fbe309 1px,transparent 1px);background-size:45px 45px;mask-image:linear-gradient(90deg,transparent 25%,black);pointer-events:none}.hero .shell{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}.hero .eyebrow{color:var(--mint)}.hero h1{font-size:clamp(2.85rem,5.55vw,4.9rem);font-weight:770;max-width:740px}.hero h1 em{font-style:normal;color:var(--mint)}.hero .lead{font-size:1.12rem;max-width:570px;color:#c4d2d3;margin-top:24px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.hero .primary{background:var(--mint);color:#103b33}.hero .primary:hover{background:#c9f8e6}.hero .secondary{background:transparent;color:#fff;border-color:#617b80}.note{font-size:.83rem;display:flex;gap:9px;align-items:center;margin-top:22px;color:#b8cbcb}.dot{width:7px;height:7px;border-radius:50%;background:#a7f0d7;flex:none}
+.visual{position:relative;background:#eff5f1;color:var(--ink);border:1px solid #cfe7d9;border-radius:18px;padding:23px;box-shadow:0 30px 80px #0006;transform:rotate(-1deg)}.visual:after{content:"";position:absolute;inset:5px -5px -5px 5px;border:1px solid #b1dbcf44;border-radius:18px;pointer-events:none;z-index:-1}.visual-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:17px}.visual-head b{font-size:.86rem}.visual-head small{font-size:.68rem;color:#436b63;white-space:nowrap;letter-spacing:.02em}.mini-icon{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:#d7eee4;color:#0a715c;font-weight:850;margin-right:8px}.visual h2{font-size:1.28rem;letter-spacing:-.02em;margin-bottom:5px}.visual p{font-size:.82rem}.visual-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:17px 0}.metric{border:1px solid #d5e0dc;border-radius:10px;background:white;padding:13px}.metric small{display:block;color:#52666b;font-size:.73rem}.metric strong{display:block;font-size:1.65rem;letter-spacing:-.06em;line-height:1.2;color:#116f5a;margin:5px 0}.metric:last-child strong{color:#172d32}.metric span{display:block;font-size:.68rem;color:#53656a}.visual-table{background:white;border:1px solid #d5e0dc;border-radius:10px;padding:2px 13px}.visual-row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.8rem;padding:10px 0;border-bottom:1px solid #e6ece9}.visual-row:last-child{border:0}.visual-row b{font-variant-numeric:tabular-nums}.visual-row small{display:block;color:#59706f;font-size:.67rem}.visual-caption{font-size:.7rem!important;margin-top:11px;color:#52666b}
+.trust{background:white;border-bottom:1px solid var(--line)}.trust .shell{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:25px 0}.trust-item{display:flex;align-items:center;gap:12px;font-size:.87rem;font-weight:650}.trust-icon{width:26px;height:26px;display:grid;place-items:center;border:1px solid #cfe1d9;border-radius:50%;color:var(--accent);flex:none;font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.case{border:1px solid var(--line);border-radius:15px;background:white;padding:26px;display:flex;flex-direction:column;align-items:start;gap:14px;box-shadow:var(--shadow)}.case-icon{width:46px;height:46px;border-radius:11px;display:grid;place-items:center;background:#e4f2eb;color:var(--accent);font-size:1.17rem;font-weight:850}.case h3{font-size:1.52rem;max-width:280px}.case p{font-size:.93rem}.case .result{border-top:1px solid var(--line);padding-top:15px;color:var(--ink);font-size:.85rem;font-weight:650;width:100%;margin-top:auto}.case-link{display:inline-flex;color:var(--accent);font-weight:750;gap:8px;font-size:.86rem;padding:3px 0}.case-link:hover{text-decoration:underline}
+.explorer{border:1px solid var(--line);border-radius:17px;background:white;display:grid;grid-template-columns:.75fr 1.25fr;overflow:hidden;box-shadow:var(--shadow)}.choices{background:#eaf1ee;padding:25px;display:flex;flex-direction:column;gap:9px;border-right:1px solid var(--line)}.choices .side-label{font-size:.78rem;color:#45605a;font-weight:750;margin:0 0 3px}.choice{text-align:left;padding:14px 15px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:650;font-size:.89rem}.choice:hover{background:#f8fbf9}.choice[aria-pressed=true]{background:white;border-color:#c3dcd1;color:var(--accent);box-shadow:0 6px 15px #1c332609}.explorer-panel{padding:34px;display:flex;flex-direction:column;align-items:start;gap:14px}.explorer-panel h3{font-size:1.85rem}.explorer-panel p{max-width:560px;font-size:.98rem}.explorer-panel ul{margin:0;padding:0;list-style-type:none;display:grid;gap:10px;color:var(--ink);font-size:.91rem}.explorer-panel li{display:flex;align-items:start;gap:9px}.explorer-panel li:before{content:"✓";color:var(--accent);font-weight:850}.explorer-panel .btn{margin-top:8px}
+.method{background:#edf3f0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.step{border-top:2px solid #b5cfc4;padding-top:21px}.step:first-child{border-color:var(--accent)}.step b{color:var(--accent);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.step h3{font-size:1.36rem;margin:10px 0}.step p{font-size:.92rem}.contact{background:var(--navy);border-radius:20px;color:white;padding:48px;display:grid;grid-template-columns:1fr .75fr;gap:54px;align-items:center;position:relative;overflow:hidden}.contact:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 95% 0%,#1d897040,transparent 60%);pointer-events:none}.contact>*{position:relative}.contact .eyebrow{color:var(--mint)}.contact h2{font-size:clamp(2.2rem,4.4vw,3.45rem);margin-bottom:16px}.contact p{color:#c6d3d4}.contact .primary{background:var(--mint);color:#103b33;min-height:51px}.contact .fine{font-size:.78rem;color:#b8c5c6;margin-top:12px}.contact .address{display:block;color:#e3f5ed;font-size:.86rem;overflow-wrap:anywhere;margin-top:9px}
+footer{padding:25px 0 34px;border-top:1px solid var(--line);font-size:.83rem;color:var(--muted)}footer .shell{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}footer a{color:var(--ink);font-weight:600}.foot-brand{font-weight:800;color:var(--ink)}
+@media(max-width:900px){.hero .shell{grid-template-columns:1fr;gap:40px}.hero{padding:65px 0}.hero h1{max-width:760px}.visual{max-width:630px;transform:none}.nav{height:70px}nav{gap:16px}.brand{width:155px}.nav-cta{display:none}.section{padding:62px 0}.section-head{align-items:start;flex-direction:column;gap:12px}.cards{grid-template-columns:1fr 1fr}.case:last-child{grid-column:span 2}.explorer{grid-template-columns:1fr 1.1fr}.contact{grid-template-columns:1fr;gap:22px}.trust .shell{gap:12px}}
+@media(max-width:600px){.shell{width:calc(100% - 32px)}.nav{height:auto;min-height:62px;flex-wrap:wrap;gap:7px;padding:12px 0}.brand{width:152px}.nav-cta{display:inline-flex;margin-left:auto;font-size:.76rem;padding:8px 11px;min-height:36px}nav{width:100%;order:3;justify-content:space-between;gap:8px;font-size:.76rem;padding:5px 0}.hero{padding:44px 0}.hero .shell{gap:30px}.hero h1{font-size:2.7rem}.hero .lead{font-size:1rem;margin-top:19px}.hero .actions .btn{width:100%}.visual{padding:15px}.visual-head{margin-bottom:11px}.visual-grid{gap:6px}.metric{padding:10px}.metric strong{font-size:1.43rem}.trust .shell{grid-template-columns:1fr;gap:10px;padding:18px 0}.trust-item{font-size:.85rem}.section{padding:47px 0}.cards,.explorer,.steps{grid-template-columns:1fr}.case:last-child{grid-column:auto}.case{padding:22px}.choices{border-right:0;border-bottom:1px solid var(--line);padding:17px;gap:4px}.choice{padding:11px 12px}.explorer-panel{padding:21px;gap:12px}.explorer-panel h3{font-size:1.6rem}.explorer-panel .btn{width:100%}.steps{gap:24px}.step{padding-top:14px}.contact{padding:25px;gap:18px}.contact .btn{width:100%}html{scroll-padding-top:115px}footer .shell{gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Premium motion layer — CSS only; decorative, no tracking, no network requests. */
+.hero{isolation:isolate;min-height:620px;display:grid;align-items:center;padding:clamp(72px,8vw,112px) 0}
+.hero:before{z-index:-3;background:radial-gradient(ellipse at 87% 24%,#135f65 0%,transparent 52%),radial-gradient(ellipse at 44% 108%,#154c46 0%,transparent 44%),linear-gradient(112deg,#0b1521 18%,#132531 79%,#152f37)}
+.hero:after{z-index:-2;opacity:.72;background-image:linear-gradient(#c4fbe30c 1px,transparent 1px),linear-gradient(90deg,#c4fbe30c 1px,transparent 1px);background-size:49px 49px;mask-image:linear-gradient(90deg,transparent 23%,black);pointer-events:none}
+.hero .shell{z-index:2;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(36px,5vw,76px)}
+.hero h1{font-size:clamp(3.15rem,5.25vw,4.95rem);font-weight:780;letter-spacing:-.061em;line-height:1.04;text-wrap:balance}
+.hero .lead{max-width:570px;line-height:1.72}
+.hero .primary{box-shadow:0 10px 24px #0e684e40}
+.hero .primary:hover{box-shadow:0 13px 28px #0c9d6f45}
+.hero .note{color:#c4d6d5}
+.ambient{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:-1;opacity:.78}
+.ambient-glow{position:absolute;width:480px;height:480px;right:-80px;top:-190px;border-radius:50%;background:radial-gradient(circle,#68efc546 0%,#2dd8a91b 38%,transparent 71%);animation:glow-drift 4.6s ease-out 1 both;will-change:transform,opacity}
+.ambient-track{position:absolute;right:-8%;top:12%;width:61%;height:75%;transform:rotate(-15deg);opacity:.65}
+.ambient-line{position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#67e5c15b 30%,#66d4db58 70%,transparent)}
+.ambient-line:after{content:"";position:absolute;top:-1px;left:0;width:20%;height:3px;border-radius:9px;background:linear-gradient(90deg,transparent,#81ffda,transparent);filter:drop-shadow(0 0 5px #5fe8b7);animation:data-flow 4.2s ease-out 1 both;opacity:.75}
+.ambient-line:nth-child(1){top:9%}.ambient-line:nth-child(1):after{animation-delay:0s}
+.ambient-line:nth-child(2){top:24%;left:10%}.ambient-line:nth-child(2):after{animation-delay:.15s;animation-duration:4.2s}
+.ambient-line:nth-child(3){top:42%;right:10%}.ambient-line:nth-child(3):after{animation-delay:.28s;animation-duration:4.15s}
+.ambient-line:nth-child(4){top:61%;left:6%}.ambient-line:nth-child(4):after{animation-delay:.38s;animation-duration:4.1s}
+.ambient-line:nth-child(5){top:80%;right:12%}.ambient-line:nth-child(5):after{animation-delay:.5s}
+@keyframes data-flow{0%{transform:translateX(-110%);opacity:0}18%{opacity:.8}80%{opacity:.65}100%{transform:translateX(510%);opacity:0}}
+@keyframes glow-drift{0%{transform:translate(0,0) scale(.9);opacity:.65}100%{transform:translate(-68px,65px) scale(1.13);opacity:1}}
+.visual{transform:none;isolation:isolate;transition:box-shadow .25s ease,transform .25s ease;padding:26px;background:linear-gradient(145deg,#f9fcfa,#edf4f0);border-color:#dbeee5;box-shadow:0 35px 75px #0005,0 0 56px #78e2bd12}
+.visual:after{inset:7px -7px -7px 7px;border-color:#95d8c54a}
+.visual .metric{box-shadow:0 3px 12px #143b2908}
+.visual-table .visual-row{padding:12px 0}
+.case,.explorer{transition:box-shadow .25s ease,border-color .25s ease,transform .25s ease}
+.case:hover{border-color:#afd9c9;box-shadow:0 18px 38px #12382712;transform:translateY(-3px)}
+.case-icon{background:linear-gradient(145deg,#eaf7ed,#d6eee4)}
+.section-head h2,.contact h2{text-wrap:balance}
+.btn{transition:background .18s,transform .18s,box-shadow .18s}
+@media(min-width:1200px){.hero .visual{max-width:535px;justify-self:end;width:100%}.hero .shell{align-items:center}.trust .shell{padding:28px 0}}
+@media(min-width:901px) and (max-width:1199px){.shell{width:calc(100% - 56px)}.hero{min-height:560px;padding:76px 0}.hero .shell{gap:32px}.hero h1{font-size:clamp(2.85rem,5.2vw,4rem)}.visual{padding:19px}.hero .lead{font-size:1.04rem}.hero .actions{gap:9px}.hero .actions .btn{padding:12px 15px}.visual-head small{white-space:normal;text-align:right}.cards{gap:12px}.case{padding:22px}}
+@media(min-width:601px) and (max-width:900px){.shell{width:calc(100% - 60px)}.hero{padding:65px 0;min-height:0}.hero .shell{grid-template-columns:1fr;gap:38px}.hero h1{font-size:clamp(3.35rem,6.8vw,4.5rem);max-width:750px;text-wrap:balance}.hero .visual{width:100%;max-width:650px;justify-self:start}.ambient-track{width:85%;right:-30%;top:4%}.ambient{opacity:.65}.trust .shell{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.trust-item{font-size:.8rem;align-items:start}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.case:last-child{grid-column:span 2}}
+@media(max-width:600px){.hero{min-height:0;padding:40px 0 48px}.hero .shell{grid-template-columns:1fr;gap:31px}.hero h1{font-size:clamp(2.45rem,9.3vw,3.3rem);line-height:1.06;letter-spacing:-.055em;text-wrap:initial}.hero h1 br{display:none}.hero .lead{font-size:1rem;line-height:1.65;margin-top:18px}.hero .actions{margin-top:24px;gap:9px}.hero .actions .btn{min-height:49px}.hero .note{font-size:.78rem;margin-top:17px}.ambient{opacity:.38}.ambient-track{top:0;width:95%;right:-44%;height:62%}.ambient-glow{width:330px;height:330px;right:-155px;top:-110px}.visual{padding:17px;max-width:100%;box-shadow:0 18px 40px #0003}.visual:after{inset:4px -4px -4px 4px}.visual-head{gap:7px}.visual-head b{font-size:.82rem}.visual-head small{font-size:.65rem;white-space:normal;text-align:right}.visual h2{font-size:1.2rem}.visual-row{gap:8px}.visual-table .visual-row{padding:10px 0}.metric small{font-size:.7rem}.metric strong{font-size:clamp(1.25rem,5.25vw,1.55rem)}.visual-caption{font-size:.69rem!important}.trust-icon{width:24px;height:24px}.nav-cta{white-space:nowrap}.case:hover{transform:none}}
+@media(max-width:350px){.shell{width:calc(100% - 26px)}.brand{width:133px}.nav-cta{font-size:.72rem;padding:8px 9px}.nav nav{font-size:.72rem}.hero h1{font-size:2.35rem}.visual{padding:12px}.metric{padding:9px}.mini-icon{width:29px;height:29px;margin-right:4px}.visual-head small{font-size:.61rem}}
+@media(prefers-reduced-motion:reduce){.ambient-glow,.ambient-line:after{animation:none!important}.ambient-line:after{display:none}.hero .btn:hover,.case:hover{transform:none}*{transition:none!important}}
+</style>
 </head>
-<body class="bg-white text-slate-900 dark:bg-darkBg dark:text-white transition-colors duration-300">
-
-  <header class="fixed top-0 w-full z-50 border-b border-slate-200/70 bg-white/90 shadow-sm backdrop-blur dark:border-white/10 dark:bg-darkBg/90 dark:shadow-white-glow">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center gap-4">
-      <a href="#inicio"
-   class="group flex min-w-0 items-center rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 dark:focus-visible:ring-offset-darkBg"
-   aria-label="SAPCAS Microservices - Inicio">
-  <span class="flex items-center rounded-2xl px-2 py-1.5 shadow-sm ring-1 ring-slate-200/80 bg-white/95 transition
-               group-hover:shadow-md
-               dark:bg-gradient-to-r dark:from-slate-900/90 dark:via-slate-950/90 dark:to-slate-900/90
-               dark:ring-cyan-400/20 dark:shadow-[0_0_25px_rgba(56,189,248,0.12)] dark:group-hover:shadow-[0_0_35px_rgba(56,189,248,0.18)]">
-    
-    <img
-      src="./logo.svg"
-      alt="SAPCAS Microservices"
-      width="560"
-      height="128"
-      class="h-9 w-auto max-w-[158px] sm:h-10 sm:max-w-[190px] md:max-w-[210px] dark:hidden"
-    />
-
-    <img
-      src="./logo-dark.svg"
-      alt="SAPCAS Microservices"
-      width="560"
-      height="128"
-      class="hidden h-9 w-auto max-w-[158px] sm:h-10 sm:max-w-[190px] md:max-w-[210px] dark:block"
-    />
-  </span>
-</a>
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#problema" class="hover:text-primary dark:hover:text-accent">Problema</a>
-        <a href="#soluciones" class="hover:text-primary dark:hover:text-accent">Soluciones</a>
-        <a href="#proceso" class="hover:text-primary dark:hover:text-accent">Proceso</a>
-        <a href="#tecnologia" class="hover:text-primary dark:hover:text-accent">Tecnología</a>
-        <a href="#contacto" class="hover:text-primary dark:hover:text-accent">Contacto</a>
-      </nav>
-
-      <div class="flex items-center gap-3">
-        <a href="#contacto" class="hidden sm:inline-flex rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white shadow hover:bg-blue-800 transition">Solicitar diagnóstico</a>
-        <button id="theme-toggle" aria-label="Cambiar modo claro u oscuro" class="relative w-14 h-8 bg-slate-200 dark:bg-slate-700 rounded-full p-1 flex items-center justify-center transition-colors duration-300">
-          <span class="text-yellow-400 text-lg transition-opacity duration-300 pr-2">☼</span>
-          <span class="text-slate-800 dark:text-slate-200 text-lg transition-opacity duration-300">☾</span>
-          <div id="theme-toggle-thumb" class="absolute top-1 left-1 w-6 h-6 bg-white dark:bg-slate-200 rounded-full shadow-md transform transition-transform duration-300"></div>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="inicio" class="pt-20">
-    <section class="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-blue-50 dark:from-darkBg dark:via-slate-950 dark:to-slate-900">
-      <div class="absolute inset-0 opacity-30 dark:opacity-20" aria-hidden="true">
-        <div class="absolute -top-24 right-0 h-72 w-72 rounded-full bg-accent blur-3xl"></div>
-        <div class="absolute bottom-0 left-0 h-72 w-72 rounded-full bg-industrial blur-3xl"></div>
-      </div>
-
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-24 lg:py-32 grid lg:grid-cols-2 gap-14 items-center">
-        <div data-aos="fade-up">
-          <p class="inline-flex items-center rounded-full border border-blue-200 bg-white/80 px-4 py-2 text-sm font-semibold text-primary shadow-sm dark:border-white/10 dark:bg-white/5 dark:text-accent">
-            IA, automatización y datos para modernizar empresas
-          </p>
-
-          <h1 class="mt-7 text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
-            Moderniza tu empresa con sistemas que automatizan, conectan datos y ayudan a decidir mejor.
-          </h1>
-
-          <p class="mt-6 text-lg sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed">
-            SAPCAS Microservices ayuda a empresas que quieren avanzar sin asumir proyectos eternos ni soluciones sobredimensionadas. Aplicamos inteligencia artificial, automatización e ingeniería de datos para eliminar tareas manuales, conectar herramientas y convertir procesos dispersos en sistemas fiables, medibles y fáciles de mantener.
-          </p>
-
-          <div class="mt-8 flex flex-col sm:flex-row gap-4">
-            <a href="#contacto" class="inline-flex justify-center rounded-xl bg-primary px-6 py-3.5 text-base font-bold text-white shadow-lg hover:bg-blue-800 transition">Quiero revisar mi caso</a>
-            <a href="#soluciones" class="inline-flex justify-center rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-base font-bold text-slate-800 hover:border-primary hover:text-primary transition dark:border-white/15 dark:bg-white/5 dark:text-white dark:hover:text-accent">Ver soluciones</a>
-          </div>
-
-          <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm text-slate-600 dark:text-slate-300">
-            <div class="rounded-xl border border-slate-200 bg-white/80 p-4 dark:border-white/10 dark:bg-white/5">
-              <strong class="block text-slate-900 dark:text-white">Experiencia real</strong>
-              7 años trabajando con datos e IA en energía, banca, telecomunicaciones e industria.
-            </div>
-            <div class="rounded-xl border border-slate-200 bg-white/80 p-4 dark:border-white/10 dark:bg-white/5">
-              <strong class="block text-slate-900 dark:text-white">Sin romper lo útil</strong>
-              Integramos y mejoramos lo que ya funciona antes de proponer sustituirlo.
-            </div>
-            <div class="rounded-xl border border-slate-200 bg-white/80 p-4 dark:border-white/10 dark:bg-white/5">
-              <strong class="block text-slate-900 dark:text-white">Calidad y garantía</strong>
-              Soluciones documentadas, trazables, probadas y preparadas para mantenerse.
-            </div>
-          </div>
-        </div>
-
-        <div class="relative" data-aos="fade-left" data-aos-delay="150">
-          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-white/10 dark:bg-slate-900/80 dark:shadow-soft-glow">
-            <div class="flex items-center justify-between border-b border-slate-200 pb-4 dark:border-white/10">
-              <div>
-                <p class="text-sm text-slate-500 dark:text-slate-400">Enfoque típico SAPCAS</p>
-                <h2 class="text-xl font-bold">Proceso actual → Automatización → Control</h2>
-              </div>
-              <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-bold text-green-700 dark:bg-green-400/10 dark:text-green-300">controlado</span>
-            </div>
-
-            <div class="mt-6 space-y-4">
-              <div class="flex gap-4 rounded-2xl bg-slate-50 p-4 dark:bg-white/5">
-                <span class="text-2xl">🏭</span>
-                <div>
-                  <h3 class="font-bold">Detectamos el proceso que frena al equipo</h3>
-                  <p class="text-sm text-slate-600 dark:text-slate-300">Tareas repetitivas, documentos, correos, sistemas aislados o decisiones sin datos.</p>
-                </div>
-              </div>
-
-              <div class="flex gap-4 rounded-2xl bg-slate-50 p-4 dark:bg-white/5">
-                <span class="text-2xl">🔐</span>
-                <div>
-                  <h3 class="font-bold">Diseñamos una solución útil y segura</h3>
-                  <p class="text-sm text-slate-600 dark:text-slate-300">IA, APIs, integraciones y reglas de negocio adaptadas al funcionamiento real de la empresa.</p>
-                </div>
-              </div>
-
-              <div class="flex gap-4 rounded-2xl bg-slate-50 p-4 dark:bg-white/5">
-                <span class="text-2xl">📦</span>
-                <div>
-                  <h3 class="font-bold">Automatizamos con control humano</h3>
-                  <p class="text-sm text-slate-600 dark:text-slate-300">Validaciones, alertas, registros y revisión manual cuando una decisión lo requiere.</p>
-                </div>
-              </div>
-
-              <div class="flex gap-4 rounded-2xl bg-slate-50 p-4 dark:bg-white/5">
-                <span class="text-2xl">📊</span>
-                <div>
-                  <h3 class="font-bold">La empresa gana tiempo y visibilidad</h3>
-                  <p class="text-sm text-slate-600 dark:text-slate-300">Menos errores, menos dependencia manual y más información para operar y crecer.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="problema" class="py-20 px-4 sm:px-6 bg-white dark:bg-slate-950">
-      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-start">
-        <div data-aos="fade-up">
-          <p class="text-sm font-bold uppercase tracking-widest text-primary dark:text-accent">El problema real</p>
-          <h2 class="mt-3 text-3xl sm:text-4xl font-black tracking-tight">Muchas empresas saben que deben modernizarse, pero la tecnología suele llegarles tarde, cara o mal explicada.</h2>
-          <p class="mt-5 text-lg text-slate-600 dark:text-slate-300 leading-relaxed">Los datos viven repartidos entre Excel, correo, WhatsApp, ERPs y aplicaciones que no se entienden entre sí. El equipo pierde horas copiando información, corrigiendo errores y dependiendo de personas concretas. Eso no es falta de capacidad: es una empresa trabajando con herramientas que ya se le han quedado pequeñas.</p>
-        </div>
-
-        <div class="grid sm:grid-cols-2 gap-4" data-aos="fade-left">
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <h3 class="font-bold">Procesos manuales</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Tareas repetitivas que consumen tiempo, generan errores y frenan al equipo.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <h3 class="font-bold">Herramientas desconectadas</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">ERP, CRM, hojas de cálculo, correo y aplicaciones sin un flujo común.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <h3 class="font-bold">Datos poco aprovechados</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">La información existe, pero no llega limpia, a tiempo ni en una forma útil para decidir.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <h3 class="font-bold">IA sin estrategia</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Herramientas de moda implantadas sin seguridad, calidad, objetivos claros ni retorno medible.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="soluciones" class="py-20 px-4 sm:px-6 bg-slate-50 dark:bg-darkBg">
-      <div class="max-w-7xl mx-auto">
-        <div class="max-w-3xl" data-aos="fade-up">
-          <p class="text-sm font-bold uppercase tracking-widest text-primary dark:text-accent">Qué hacemos</p>
-          <h2 class="mt-3 text-3xl sm:text-4xl font-black tracking-tight">Soluciones concretas para que una empresa trabaje mejor, decida mejor y crezca con control.</h2>
-        </div>
-
-        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <article class="rounded-3xl bg-white p-7 shadow-sm border border-slate-200 dark:bg-slate-900 dark:border-white/10" data-aos="fade-up">
-            <div class="text-3xl">🔌</div>
-            <h3 class="mt-4 text-xl font-bold">Integración de sistemas y APIs</h3>
-            <p class="mt-3 text-slate-600 dark:text-slate-300">Conectamos ERP, CRM, ecommerce, aplicaciones internas y servicios cloud para que la información circule con validaciones, seguridad y trazabilidad.</p>
-          </article>
-
-          <article class="rounded-3xl bg-white p-7 shadow-sm border border-slate-200 dark:bg-slate-900 dark:border-white/10" data-aos="fade-up" data-aos-delay="80">
-            <div class="text-3xl">🧾</div>
-            <h3 class="mt-4 text-xl font-bold">Automatización de procesos</h3>
-            <p class="mt-3 text-slate-600 dark:text-slate-300">Automatizamos tareas administrativas, operativas y comerciales: documentos, correos, validaciones, cargas, conciliaciones, avisos y flujos internos.</p>
-          </article>
-
-          <article class="rounded-3xl bg-white p-7 shadow-sm border border-slate-200 dark:bg-slate-900 dark:border-white/10" data-aos="fade-up" data-aos-delay="160">
-            <div class="text-3xl">🏷️</div>
-            <h3 class="mt-4 text-xl font-bold">Ingeniería y calidad de datos</h3>
-            <p class="mt-3 text-slate-600 dark:text-slate-300">Ordenamos, limpiamos y conectamos datos para crear una base fiable de reporting, analítica, automatización e inteligencia artificial.</p>
-          </article>
-
-          <article class="rounded-3xl bg-white p-7 shadow-sm border border-slate-200 dark:bg-slate-900 dark:border-white/10" data-aos="fade-up">
-            <div class="text-3xl">🛒</div>
-            <h3 class="mt-4 text-xl font-bold">Aplicaciones y portales internos</h3>
-            <p class="mt-3 text-slate-600 dark:text-slate-300">Creamos herramientas sencillas para clientes y equipos: portales, formularios, paneles operativos y soluciones a medida sin complejidad innecesaria.</p>
-          </article>
-
-          <article class="rounded-3xl bg-white p-7 shadow-sm border border-slate-200 dark:bg-slate-900 dark:border-white/10" data-aos="fade-up" data-aos-delay="80">
-            <div class="text-3xl">📈</div>
-            <h3 class="mt-4 text-xl font-bold">Reporting y control operativo</h3>
-            <p class="mt-3 text-slate-600 dark:text-slate-300">Dashboards y pipelines para entender actividad, costes, incidencias, rendimiento y oportunidades con datos actualizados y comprensibles.</p>
-          </article>
-
-          <article class="rounded-3xl bg-white p-7 shadow-sm border border-slate-200 dark:bg-slate-900 dark:border-white/10" data-aos="fade-up" data-aos-delay="160">
-            <div class="text-3xl">🧠</div>
-            <h3 class="mt-4 text-xl font-bold">IA aplicada con sentido</h3>
-            <p class="mt-3 text-slate-600 dark:text-slate-300">Asistentes internos, extracción documental, clasificación, búsqueda inteligente y apoyo a decisiones, siempre con control, privacidad y un caso de uso claro.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="proceso" class="py-20 px-4 sm:px-6 bg-white dark:bg-slate-950">
-      <div class="max-w-7xl mx-auto">
-        <div class="text-center max-w-3xl mx-auto" data-aos="fade-up">
-          <p class="text-sm font-bold uppercase tracking-widest text-primary dark:text-accent">Cómo implantamos</p>
-          <h2 class="mt-3 text-3xl sm:text-4xl font-black tracking-tight">Primero entendemos el negocio. Luego automatizamos sin hacer un Frankenstein.</h2>
-        </div>
-
-        <div class="mt-12 grid md:grid-cols-5 gap-5">
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <span class="text-sm font-black text-primary dark:text-accent">01</span>
-            <h3 class="mt-3 font-bold">Diagnóstico</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Procesos, herramientas, datos, riesgos y problemas que realmente cuestan tiempo o dinero.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <span class="text-sm font-black text-primary dark:text-accent">02</span>
-            <h3 class="mt-3 font-bold">Diseño</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Arquitectura, reglas, seguridad, calidad, responsables y excepciones manuales.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <span class="text-sm font-black text-primary dark:text-accent">03</span>
-            <h3 class="mt-3 font-bold">MVP</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Primera solución útil con alcance cerrado, coste controlado y resultado medible.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <span class="text-sm font-black text-primary dark:text-accent">04</span>
-            <h3 class="mt-3 font-bold">Validación</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Pruebas con datos y situaciones reales antes de poner nada crítico en producción.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10 dark:bg-white/5">
-            <span class="text-sm font-black text-primary dark:text-accent">05</span>
-            <h3 class="mt-3 font-bold">Operación</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Soporte, monitorización, documentación, garantía y evolución por fases.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="tecnologia" class="py-20 px-4 sm:px-6 bg-slate-50 dark:bg-darkBg">
-      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
-        <div data-aos="fade-up">
-          <p class="text-sm font-bold uppercase tracking-widest text-primary dark:text-accent">Base técnica</p>
-          <h2 class="mt-3 text-3xl sm:text-4xl font-black tracking-tight">Tecnología seria, explicada con claridad y construida para durar.</h2>
-          <p class="mt-5 text-lg text-slate-600 dark:text-slate-300 leading-relaxed">Aplicamos prácticas de ingeniería utilizadas en entornos exigentes de energía, banca, telecomunicaciones e industria: seguridad, validación, trazabilidad, despliegues controlados, monitorización y documentación. La empresa recibe una solución profesional, no un experimento brillante que solo entiende quien lo programó.</p>
-        </div>
-
-        <div class="grid sm:grid-cols-2 gap-4" data-aos="fade-left">
-          <div class="rounded-2xl bg-white p-5 border border-slate-200 dark:bg-slate-900 dark:border-white/10">
-            <h3 class="font-bold">Python / FastAPI</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">APIs, automatizaciones y servicios mantenibles.</p>
-          </div>
-          <div class="rounded-2xl bg-white p-5 border border-slate-200 dark:bg-slate-900 dark:border-white/10">
-            <h3 class="font-bold">PostgreSQL / SQLite</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Persistencia, control de estados y auditoría.</p>
-          </div>
-          <div class="rounded-2xl bg-white p-5 border border-slate-200 dark:bg-slate-900 dark:border-white/10">
-            <h3 class="font-bold">GCP / Cloud Run</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Despliegue seguro y escalable según la necesidad real.</p>
-          </div>
-          <div class="rounded-2xl bg-white p-5 border border-slate-200 dark:bg-slate-900 dark:border-white/10">
-            <h3 class="font-bold">BigQuery / Data</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Analítica, reporting, calidad y gobierno del dato.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="sobre-nosotros" class="py-20 px-4 sm:px-6 bg-white dark:bg-slate-950">
-      <div class="max-w-5xl mx-auto text-center" data-aos="fade-up">
-        <p class="text-sm font-bold uppercase tracking-widest text-primary dark:text-accent">Quién hay detrás</p>
-        <h2 class="mt-3 text-3xl sm:text-4xl font-black tracking-tight">SAPCAS Microservices nace para acercar tecnología de nivel profesional a empresas que no quieren quedarse atrás.</h2>
-        <p class="mt-5 text-lg text-slate-600 dark:text-slate-300 leading-relaxed">Detrás de SAPCAS hay 7 años de experiencia en datos e inteligencia artificial trabajando en sectores exigentes como energía, banca, telecomunicaciones e industria. Ese conocimiento se transforma en soluciones cercanas y realistas para empresas: entendemos el negocio, hablamos con las personas que usan el proceso y construimos algo que pueda implantarse, medirse y mantenerse.</p>
-      </div>
-
-      <div class="mt-10 max-w-5xl mx-auto grid md:grid-cols-3 gap-6">
-        <div class="rounded-3xl border border-slate-200 p-7 dark:border-white/10 dark:bg-white/5">
-          <h3 class="font-bold text-xl">Mentalidad consultora</h3>
-          <p class="mt-3 text-slate-600 dark:text-slate-300">Antes de proponer tecnología, entendemos el proceso, el coste, el riesgo y el retorno esperado.</p>
-        </div>
-
-        <div class="rounded-3xl border border-slate-200 p-7 dark:border-white/10 dark:bg-white/5">
-          <h3 class="font-bold text-xl">Ejecución técnica</h3>
-          <p class="mt-3 text-slate-600 dark:text-slate-300">IA, APIs, datos, cloud, automatización, pruebas y documentación para mantener cada solución viva.</p>
-        </div>
-
-        <div class="rounded-3xl border border-slate-200 p-7 dark:border-white/10 dark:bg-white/5">
-          <h3 class="font-bold text-xl">Compromiso con la empresa</h3>
-          <p class="mt-3 text-slate-600 dark:text-slate-300">Proyectos por fases, comunicación clara, calidad técnica y acompañamiento después de la entrega.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacto" class="py-20 px-4 sm:px-6 bg-primary text-white">
-      <div class="max-w-5xl mx-auto text-center" data-aos="fade-up">
-        <h2 class="text-3xl sm:text-4xl font-black tracking-tight">¿Tu empresa necesita modernizarse, pero no sabes por dónde empezar?</h2>
-        <p class="mt-5 text-lg text-blue-100 leading-relaxed">Cuéntanos qué proceso te roba más tiempo, qué herramientas utilizas y dónde se producen los errores. Recibirás una primera valoración clara sobre qué mejorar, qué automatizar primero y cómo hacerlo sin poner en riesgo la operativa.</p>
-
-        <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sapcasmicroservice@gmail.com&su=Diagn%C3%B3stico%20SAPCAS%20Microservices&body=Hola%20SAPCAS%2C%0A%0AQuiero%20revisar%20un%20caso%20de%20automatizaci%C3%B3n%2C%20datos%20o%20IA.%0A%0AEmpresa%3A%0AHerramientas%20actuales%3A%0AProceso%20o%20problema%20a%20mejorar%3A%0A" target="_blank" rel="noopener noreferrer" class="inline-flex justify-center rounded-xl bg-white px-6 py-3.5 text-base font-bold text-primary shadow-lg hover:bg-blue-50 transition">Escribir a SAPCAS</a>
-          <a href="#soluciones" class="inline-flex justify-center rounded-xl border border-white/40 px-6 py-3.5 text-base font-bold text-white hover:bg-white/10 transition">Revisar servicios</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="py-8 bg-slate-100 text-center text-slate-600 dark:bg-slate-950 dark:text-slate-400">
-    <p>&copy; 2026 SAPCAS Microservices. IA, automatización, datos e integraciones de calidad para empresas.</p>
-  </footer>
-
-  <script>
-    AOS.init({ once: true, duration: 650 });
-
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const themeThumb = document.getElementById('theme-toggle-thumb');
-    const iconSun = themeToggleBtn.querySelector('span:first-child');
-    const iconMoon = themeToggleBtn.querySelector('span:nth-child(2)');
-
-    const updateToggle = () => {
-      const isDark = document.documentElement.classList.contains('dark');
-      themeThumb.style.transform = isDark ? 'translateX(24px)' : 'translateX(0)';
-      iconSun.style.opacity = isDark ? '1' : '0.45';
-      iconMoon.style.opacity = isDark ? '0.45' : '1';
-    };
-
-    themeToggleBtn.addEventListener('click', () => {
-      document.documentElement.classList.toggle('dark');
-      localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
-      updateToggle();
-    });
-
-    if (localStorage.getItem('theme') === 'light') {
-      document.documentElement.classList.remove('dark');
-    } else {
-      document.documentElement.classList.add('dark');
-    }
-
-    updateToggle();
-  </script>
+<body>
+<a class="skip" href="#inicio">Saltar al contenido</a>
+<header><div class="shell nav">
+<a class="brand" href="#inicio" aria-label="SAPCAS Microservices, inicio"><img src="./logo.svg" width="560" height="128" alt="SAPCAS Microservices"></a>
+<nav aria-label="Navegación principal"><a href="#soluciones">Soluciones</a><a href="#casos">Casos de uso</a><a href="#metodo">Cómo trabajamos</a></nav>
+<a class="btn primary nav-cta" href="#contacto">Hablemos <span class="arrow" aria-hidden="true">↗</span></a>
+</div></header>
+<main id="inicio">
+<section class="hero">
+<div class="ambient" aria-hidden="true"><div class="ambient-glow"></div><div class="ambient-track"><div class="ambient-line"></div><div class="ambient-line"></div><div class="ambient-line"></div><div class="ambient-line"></div><div class="ambient-line"></div></div></div>
+<div class="shell">
+<div><p class="eyebrow">Datos · Automatización · Inteligencia artificial</p><h1>Menos tareas manuales.<br> <em>Más control de tu negocio.</em></h1>
+<p class="lead">Conecta tus herramientas, detecta errores y convierte la información que ya tienes en decisiones útiles. Diseñamos soluciones de datos y automatización adaptadas a lo que tu empresa necesita.</p>
+<div class="actions"><a class="btn primary" href="#contacto">Cuéntanos qué necesitas <span class="arrow" aria-hidden="true">↗</span></a><a class="btn secondary" href="#soluciones">Explorar soluciones</a></div>
+<p class="note"><span class="dot"></span> Desde Sevilla, para empresas de España.</p></div>
+<aside class="visual" aria-label="Ejemplo ilustrativo de conciliación de trabajos">
+<div class="visual-head"><b><span class="mini-icon" aria-hidden="true">F</span>Control operativo</b><small>Ejemplo ilustrativo</small></div>
+<h2>¿Qué falta por facturar?</h2><p>Partes terminados frente a facturas registradas.</p>
+<div class="visual-grid"><div class="metric"><small>Importe a revisar</small><strong>240,00 €</strong><span>3 diferencias detectadas</span></div><div class="metric"><small>Partes analizados</small><strong>5</strong><span>1 conciliado · 1 en curso</span></div></div>
+<div class="visual-table"><div class="visual-row"><div>Sin factura<small>Parte W001</small></div><b>100,00 €</b></div><div class="visual-row"><div>Facturación parcial<small>Parte W003</small></div><b>40,00 €</b></div><div class="visual-row"><div>Factura anulada<small>Parte W004</small></div><b>100,00 €</b></div></div>
+<p class="visual-caption">Datos ficticios. Importes pendientes de validación, no ahorros confirmados.</p></aside>
+</div></section>
+<div class="trust"><div class="shell"><div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span> Aprovecha tus sistemas actuales</div><div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span> Resultados claros y revisables</div><div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span> Soluciones por fases, sin complejidad innecesaria</div></div></div>
+<section class="section" id="soluciones"><div class="shell">
+<div class="section-head"><div><p class="eyebrow">Soluciones para tu empresa</p><h2>¿Te suena alguno de estos problemas?</h2></div><p>Empezamos por el proceso que más tiempo, dinero o visibilidad te está quitando.</p></div>
+<div class="cards">
+<article class="case"><div class="case-icon" aria-hidden="true">↻</div><h3>Tu equipo repite las mismas tareas</h3><p>Copiar información, preparar informes, revisar documentos o mover datos de una herramienta a otra.</p><div class="result">Automatización de procesos y documentos.</div><a class="case-link" data-case="automation" href="#casos">Explorar automatización <span aria-hidden="true">↗</span></a></article>
+<article class="case"><div class="case-icon" aria-hidden="true">≋</div><h3>Tienes datos, pero no respuestas</h3><p>Excel, ERP y aplicaciones que no coinciden. Información duplicada o indicadores que llegan tarde.</p><div class="result">Integración, calidad de datos y cuadros de mando.</div><a class="case-link" data-case="data" href="#casos">Explorar datos <span aria-hidden="true">↗</span></a></article>
+<article class="case"><div class="case-icon" aria-hidden="true">€</div><h3>No tienes claro dónde pierdes dinero</h3><p>Trabajos sin conciliar, facturas pendientes, costes difíciles de seguir y oportunidades que pasan desapercibidas.</p><div class="result">Auditoría de información y control operativo.</div><a class="case-link" data-case="control" href="#casos">Explorar control <span aria-hidden="true">↗</span></a></article>
+</div></div></section>
+<section class="section" id="casos" style="padding-top:0"><div class="shell">
+<div class="section-head"><div><p class="eyebrow">Casos de uso</p><h2>Elige lo que quieres mejorar.</h2></div><p>Descubre ejemplos de soluciones que podemos explorar contigo; cada caso se valida antes de implantarlo.</p></div>
+<div class="explorer"><div class="choices" aria-label="Elegir necesidad"><p class="side-label">Necesidades habituales</p><button class="choice" type="button" data-choice="control" aria-pressed="true">Control de trabajos y facturas <span aria-hidden="true">↗</span></button><button class="choice" type="button" data-choice="automation" aria-pressed="false">Automatización administrativa <span aria-hidden="true">↗</span></button><button class="choice" type="button" data-choice="data" aria-pressed="false">Datos fiables e informes <span aria-hidden="true">↗</span></button><button class="choice" type="button" data-choice="opportunities" aria-pressed="false">Detectar oportunidades <span aria-hidden="true">↗</span></button></div>
+<div class="explorer-panel" id="case-panel"><h3 id="case-title">Haz visible lo que queda por revisar.</h3><p id="case-description">Para empresas de servicios e instalaciones: relacionar trabajos, facturas y datos operativos para identificar diferencias que merecen atención.</p><ul id="case-results"><li>Conciliar trabajos y facturas existentes.</li><li>Detectar faltantes y diferencias con evidencias.</li><li>Priorizar la revisión sin sustituir el ERP.</li></ul><a class="btn primary" id="case-contact" href="mailto:sapcasmicroservice@gmail.com?subject=Consulta%20SAPCAS%20Control%20operativo">Quiero explorar este caso <span aria-hidden="true">↗</span></a></div>
+</div></div></section>
+<section class="section method" id="metodo"><div class="shell">
+<div class="section-head"><div><p class="eyebrow">Cómo trabajamos</p><h2>Empieza pequeño.<br>Mejora con evidencia.</h2></div><p>Ingeniería del dato, automatización e IA aplicadas al problema, no al revés.</p></div>
+<div class="steps"><article class="step"><b>01 · Entender</b><h3>Identificar el problema</h3><p>Conocemos tu proceso, tus herramientas y el resultado que buscas.</p></article><article class="step"><b>02 · Probar</b><h3>Diseñar una prueba acotada</h3><p>Proponemos un alcance claro y una forma de medir si la solución funciona.</p></article><article class="step"><b>03 · Mejorar</b><h3>Evolucionar con control</h3><p>Validamos resultados, seguridad y utilidad antes de ampliar el desarrollo.</p></article></div>
+</div></section>
+<section class="section" id="contacto"><div class="shell"><div class="contact"><div><p class="eyebrow">Hablemos de tu negocio</p><h2>El siguiente paso empieza por una conversación.</h2><p>Cuéntanos qué quieres mejorar. Exploraremos si los datos, la automatización o la IA pueden ayudarte a conseguirlo.</p></div><div><a class="btn primary" href="mailto:sapcasmicroservice@gmail.com?subject=Consulta%20SAPCAS&amp;body=Hola%20SAPCAS%2C%0A%0AEmpresa%3A%0AProceso%20que%20quiero%20mejorar%3A%0AHerramientas%20actuales%3A%0A">Contactar con SAPCAS <span aria-hidden="true">↗</span></a><a class="address" href="mailto:sapcasmicroservice@gmail.com">sapcasmicroservice@gmail.com</a><p class="fine">No compartas información confidencial ni datos personales de clientes en el primer contacto.</p></div></div></div></section>
+</main>
+<footer><div class="shell"><span class="foot-brand">SAPCAS Microservices</span><span>Datos, automatización e IA · Sevilla, España</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+<script>
+(function(){
+const cases={
+ control:{title:"Haz visible lo que queda por revisar.",description:"Para empresas de servicios e instalaciones: relacionar trabajos, facturas y datos operativos para identificar diferencias que merecen atención.",items:["Conciliar trabajos y facturas existentes.","Detectar faltantes y diferencias con evidencias.","Priorizar la revisión sin sustituir el ERP."],subject:"Control operativo"},
+ automation:{title:"Deja que las tareas repetitivas sigan un flujo.",description:"Para equipos administrativos y operativos que dedican tiempo a copiar, revisar o trasladar información entre herramientas.",items:["Organizar entradas de documentos y registros.","Validar información antes de procesarla.","Preparar avisos e informes con revisión humana."],subject:"Automatización de procesos"},
+ data:{title:"Una base fiable para decidir.",description:"Para negocios con registros repartidos entre hojas de cálculo, sistemas de gestión y aplicaciones que necesitan unificar información.",items:["Identificar duplicados y registros incompletos.","Relacionar fuentes con reglas verificables.","Crear indicadores claros a partir de datos validados."],subject:"Calidad e integración de datos"},
+ opportunities:{title:"Dedica tiempo a las oportunidades que encajan.",description:"Para empresas que necesitan filtrar oportunidades comerciales o licitaciones y entender qué merece una revisión prioritaria.",items:["Organizar datos de fuentes públicas autorizadas.","Aplicar filtros según actividad y criterios de negocio.","Mantener referencia a la fuente para revisar requisitos."],subject:"Oportunidades comerciales"}
+};
+const buttons=document.querySelectorAll('[data-choice]'), title=document.getElementById('case-title'), description=document.getElementById('case-description'), list=document.getElementById('case-results'), contact=document.getElementById('case-contact');
+function choose(key){const item=cases[key];if(!item)return;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.choice===key)));title.textContent=item.title;description.textContent=item.description;list.replaceChildren(...item.items.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));contact.href='mailto:sapcasmicroservice@gmail.com?subject='+encodeURIComponent('Consulta SAPCAS — '+item.subject)+'&body='+encodeURIComponent('Hola SAPCAS,\n\nMe interesa explorar este caso.\nEmpresa:\nProceso a mejorar:\nHerramientas actuales:\n');}
+buttons.forEach(b=>b.addEventListener('click',()=>choose(b.dataset.choice)));
+document.querySelectorAll('[data-case]').forEach(a=>a.addEventListener('click',()=>choose(a.dataset.case)));
+})();
+</script>
 </body>
 </html>
